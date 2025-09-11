@@ -72,7 +72,7 @@ Cette formation vous apprendra à maîtriser le **prompt engineering**, l'art de
 ### 1. Cloner le repository
 
 ```bash
-git clone <url-du-repository>
+git clone https://github.com/LeCoinStat/FormationPromptEngineering.git
 cd FormationPromptEngineering
 ```
 
@@ -266,7 +266,7 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 ## 🔄 Mises à jour
 
 - **v1.0** : Version initiale avec les 4 modules de base
-- **Prochaines versions** : Modules LangChain, évaluation et sécurité
+
 
 ---
 
